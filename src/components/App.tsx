@@ -11,7 +11,7 @@ import { MiniTerminal } from './MiniTerminal';
 
 export default function App() {
   return (
-    <div className="h-screen overflow-y-scroll overflow-x-hidden bg-[#0a0a0a] text-white snap-y snap-mandatory scroll-smooth" style={{ scrollBehavior: 'smooth' }}>
+    <div className="h-screen overflow-y-scroll overflow-x-hidden bg-[#0a0a0a] text-white snap-y snap-proximity scroll-smooth" style={{ scrollBehavior: 'smooth' }}>
       <style>{`
         /* ===== GLOBAL STYLES ===== */
         * {
@@ -117,8 +117,8 @@ export default function App() {
           <BentoSkills />
         </section>
 
-        {/* PROJECTS SECTION - No snap to allow free scrolling through list */}
-        <section className="py-20 scroll-snap-align-none">
+        {/* PROJECTS SECTION */}
+        <section className="py-20 snap-start">
           <ProjectsCheatSheet />
         </section>
 
